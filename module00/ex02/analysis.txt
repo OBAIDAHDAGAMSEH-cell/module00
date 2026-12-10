@@ -1,0 +1,146 @@
+ANALYSIS OF THE TENANCY AGREEMENT
+Vogsphere Lettings | Housing Code of the Galactic Union
+Date of analysis: 9 December 2026
+
+1.  NOTICE PERIOD IN THE LEASE.
+
+Article 6.1 of the lease requires THREE (3) MONTHS’ notice. Notice must be
+given by recorded delivery with acknowledgement of receipt, by bailiff’s
+notice, or by hand delivery against a signed receipt. The general three-month
+period is also stated in Housing Code Article L-212, subject to the
+reduced-notice cases in Article L-213.
+
+2.  REDUCED NOTICE PERIOD
+
+- Possible: YES.
+
+- Reason(s): The rented home is at 27 Towel Avenue, Light City, Ursa Minor Beta.
+  The Housing Code appendix expressly lists Light City (Ursa Minor Beta) as a
+  high-demand rental area. This gives you the right to a reduced one-month
+  notice period under Article L-213(1°).
+
+Lumio’s move to Magrathea may also be relevant, but Article L-213(2°) applies
+where the tenant “is relocated by their employer”. Because you say you have
+decided to follow the company, the documents do not establish whether this is
+an employer-directed relocation. Do not rely on this ground unless Lumio
+confirms in writing that you are being relocated by the employer. It is not
+necessary if you rely on the high-demand-area ground.
+
+- Article(s) of the Housing Code: Article L-213(1°): “the home is located in a
+  high-demand rental area, as listed in the appendix to this title”. The
+  appendix lists “Light City (Ursa Minor Beta)”. This is the clear basis for
+  one-month notice.
+
+Article L-213(2°): includes the case where “the tenant … is relocated by their
+employer”. This is an additional ground only if the move is properly
+characterised and evidenced as an employer relocation.
+
+Article L-213 also requires you to state the reason for reduced notice in your
+notice letter and provide proof when sending it. Otherwise, the three-month
+notice period applies.
+
+Article L-210 makes the Housing Code provisions mandatory: no contract may
+depart from them to the tenant’s detriment.
+
+Recommended evidence: include a copy of the lease showing the Light City
+rental address. State expressly in the notice letter that you claim the
+one-month period because the home is in Light City, an area listed in the
+Housing Code appendix.
+
+3.  EARLIEST DEPARTURE
+
+- Letter sent: today, 9 December 2026
+
+- Estimated receipt by the landlord: in approximately 2 calendar days, around
+  11 December 2026, if recorded delivery reaches the agency on that estimate.
+  This is not guaranteed; use the actual delivery acknowledgement.
+
+- Earliest possible departure: approximately 11 January 2027, if the landlord
+  receives the letter on 11 December 2026.
+
+- Compatible with the move in 5 weeks: YES, on that estimated receipt date.
+
+- Explanation: Under Article L-214, the notice period starts on the day the
+  landlord RECEIVES the notice letter, not the day you send it. A one-month
+  notice period therefore runs from the actual receipt date.
+
+If receipt is on 11 December 2026, the one-month period ends on approximately
+11 January 2027. Five weeks from 9 December 2026 is 13 January 2027, leaving
+approximately two days between the estimated end of notice and the planned
+move.
+
+To have the one-month notice end by 13 January 2027, the landlord must receive
+the letter no later than 13 December 2026. The estimated 11 December receipt
+would meet this, but delivery is not assured. Send it immediately by recorded
+delivery with acknowledgement of receipt, or use another method permitted by
+Article L-214. Keep proof of the date of receipt.
+
+Article L-215 says that the tenant owes rent and charges only for the duration
+of the notice period, unless the home is occupied earlier by a new tenant with
+the landlord’s agreement. On the assumed receipt date, you should not owe rent
+beyond the end of the one-month notice period, subject to the actual receipt
+date and the Code.
+
+4.  FORBIDDEN CLAUSES
+
++-------------------------+----------------------------+---------------------------------------------------+
+| Lease clause (article)  | What it says               | Housing Code article that forbids it              |
++-------------------------+----------------------------+---------------------------------------------------+
+| Article 4.1 – Method of | Requires the tenant to pay | Article L-220(a): a clause requiring the tenant   |
+| payment                 | rent exclusively by direct | to pay rent by direct debit is deemed unwritten.  |
+|                         | debit from their bank      |                                                   |
+|                         | account.                   |                                                   |
++-------------------------+----------------------------+---------------------------------------------------+
+| Article 4.2 – Late      | Imposes an automatic       | Article L-220(b): clauses providing for penalties |
+| payment                 | penalty equal to 10% of    | or fines for late payment of rent or charges are  |
+|                         | the rent per week of       | deemed unwritten.                                 |
+|                         | delay.                     |                                                   |
++-------------------------+----------------------------+---------------------------------------------------+
+| Article 7.3 – Insurance | Requires the tenant to     | Article L-220(d): a clause requiring insurance    |
+|                         | insure the home            | with an insurer chosen by the landlord is deemed  |
+|                         | exclusively with VOGON     | unwritten.                                        |
+|                         | INSURANCE, the insurer     |                                                   |
+|                         | chosen by the              |                                                   |
+|                         | landlord/agency.           |                                                   |
++-------------------------+----------------------------+---------------------------------------------------+
+| Article 7.5 – Pets      | Strictly forbids keeping   | Article L-220(c): a general ban on keeping pets   |
+|                         | any pet whatsoever.        | is deemed unwritten, except for species           |
+|                         |                            | classified as dangerous.                          |
++-------------------------+----------------------------+---------------------------------------------------+
+
+Article L-220 states that a clause in one of these categories is “deemed
+unwritten” and has no effect; the rest of the contract continues to apply.
+
+Other clauses checked:
+- Article 6.1’s three-month notice is the general period, not a
+  forbidden-clause category in Article L-220. However, it cannot override your
+  mandatory right to one month’s notice under Article L-213(1°), provided you
+  state the reason and provide proof when sending notice.
+
+- Article 7.1 says you may not alter the premises without the landlord’s
+  written consent. This is consistent with the first sentence of Article
+  L-218. The Code also says improvements which do not amount to an alteration
+  may be carried out freely; the lease excerpt does not expressly prohibit
+  those improvements.
+
+- Article VIII says the inventory will be drawn up jointly, but it does not
+  say you must pay for an inventory carried out by the landlord. Therefore,
+  the specific prohibition in Article L-220(e) is not shown to be breached by
+  the text provided.
+
+- Article 6.2 provides for six months’ notice by the landlord under the
+  conditions in the Housing Code. The supplied extract does not set out those
+  conditions, so this analysis cannot assess that clause further.
+
+CONCLUSION
+
+You are entitled to claim ONE MONTH’S notice because the rented home is in
+Light City, expressly listed as a high-demand rental area in the Housing Code
+appendix. State that reason in your notice letter and provide proof when
+sending it. If the agency receives the letter on approximately 11 December
+2026, the earliest departure is approximately 11 January 2027, compatible with
+your planned move around 13 January 2027. The actual receipt date controls.
+
+This analysis is based on the three lease-page images and the supplied extract
+of the Housing Code. The postal delivery estimate is an assumption, not a
+guaranteed delivery date.

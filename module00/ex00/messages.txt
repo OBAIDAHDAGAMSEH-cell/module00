@@ -1,0 +1,133 @@
+MESSAGE 1
+- Tool used:ChatGPT
+- Original prompt:
+    1. write me an email for my boss .
+- Result: for email asked me some questions
+- Improved prompt:
+I am project manager at Lumio, a 40-person company that makes lamps and light fittings . i live my partner and my 2 children, aged 9 and 6. thats mean we are 4 people in a table . Lumio is moving its headquarters to the planet Magrathea, and i have decided to follow: i am moving in 5 weeks . 
+I am in charge of launching the AUBE range of lamps for the client Bazar Betelgeuse, a chain of 35 shops, planned in 6 weeks. Nothing is going to plan . 
+Marek (my manager), Sofia (designer), Thomas (production), Aiko(logistics), Léo (marketing) . my friend Sam is coming for dinner. She is allergic to nuts . for this conversation, assume that the current year is 7419 . 
+now do the three of this :
+1- write me an email for my boss , contain how Lumio's move to Magrathea will work , we need meeting for AUBE . the tone of email formal and format it as email. 
+- Result: Let's organize all three tasks based on your role as Project Manager at Lumio, your upcoming relocation to Magrathea, the AUBE launch, and your family situation. 
+
+    1. Formal email to your boss - Marek
+Dear Marek,
+I hope you are doing well.
+I am writing to discuss two important matters that require our attention: Lumio's relocation to Magrathea and the upcoming launch of the AUBE lamp range for our client, Bazar Betelgeuse.
+1. Relocation to Magrathea
+As Lumio prepares to move its headquarters, I would appreciate clarification on how the relocation will be organised, particularly regarding:
+    - The moving schedule and the expected date of operations at the new headquarters.
+    - Travel and relocation arrangements for employees and their families.
+    - Accommodation and housing support.
+    - Schooling arrangements for employees' children.
+    - The continuity of our projects and responsibilities during the transition.
+As I will be relocating with my partner and our two children (aged 9 and 6) in five weeks, it is important for me to understand the arrangements in advance.
+2. AUBE Lamp Range - Urgent Project Meeting
+The AUBE range launch for Bazar Betelgeuse, which operates 35 shops, is scheduled in six weeks. Unfortunately, several aspects of the project are not progressing according to plan.
+I would therefore like to arrange an urgent meeting with you, Sofia, Thomas, Aiko and Léo to review the current situation, identify the main challenges and agree on corrective actions.
+I suggest that we discuss:
+    - Design approval and remaining product specifications.
+    - Production progress and potential delays.
+    - Logistics, stock availability and distribution to all 35 shops.
+    - Marketing preparations and launch activities.
+    - Responsibilities, deadlines and a revised project timeline.
+Given the importance of this client and the upcoming launch, I believe we need a coordinated action plan to ensure the successful delivery of the AUBE range.
+Please let me know your availability so that we can schedule this meeting as soon as possible.
+Thank you for your time and support.
+Kind regards,
+Project Manager
+Lumio
+
+MESSAGE 2
+- Tool used:ChatGPT
+- Original prompt:
+    2. dinner idea .
+- Result: Creamy Chicken Pasta for dinner idea
+- Improved prompt:
+I am project manager at Lumio, a 40-person company that makes lamps and light fittings . i live my partner and my 2 children, aged 9 and 6. thats mean we are 4 people in a table . Lumio is moving its headquarters to the planet Magrathea, and i have decided to follow: i am moving in 5 weeks . 
+I am in charge of launching the AUBE range of lamps for the client Bazar Betelgeuse, a chain of 35 shops, planned in 6 weeks. Nothing is going to plan . 
+Marek (my manager), Sofia (designer), Thomas (production), Aiko(logistics), Léo (marketing) . my friend Sam is coming for dinner. She is allergic to nuts . for this conversation, assume that the current year is 7419 . 
+now do the three of this :
+2- dinner idea , budget 100 dollars , for sam , me , partner and my 2 children . format the idea in table .
+- Result:
+    2. Dinner idea - Budget $100 
+
+For dinner with Sam, you, your partner and your two children, I recommend a family-style Italian dinner.
+Proposed dinner menu and budget
+Item	Description	Estimated cost
+Main course	Chicken Parmesan (5 portions)	$24
+Side dish	Creamy mushroom pasta	$12
+Salad	Fresh green salad	$8
+Side dish	Garlic bread	$5
+Dessert	Chocolate brownies and vanilla ice cream	$12
+Drinks	Juice, water and soft drinks	$10
+Extras	Sauces, herbs and seasonings	$7
+Total		$78
+Estimated remaining budget
+$22
+Important allergy precautions for Sam:
+    - Do not use nuts or nut-based oils in any dish.
+    - Check ingredient labels, especially chocolate, bread and sauces.
+    - Avoid products with precautionary warnings about nut contamination.
+    - Use clean utensils, pans and preparation surfaces.
+    - Confirm with Sam whether she has any additional allergy requirements.
+The menu is designed to be suitable for five people, including two children.
+
+MESSAGE 3
+- Tool used:ChatGPT
+- Original prompt:
+    3.  explain pensions .
+- Result: definition and three common type of pensions.
+- Improved prompt:
+I am project manager at Lumio, a 40-person company that makes lamps and light fittings . i live my partner and my 2 children, aged 9 and 6. thats mean we are 4 people in a table . Lumio is moving its headquarters to the planet Magrathea, and i have decided to follow: i am moving in 5 weeks . 
+I am in charge of launching the AUBE range of lamps for the client Bazar Betelgeuse, a chain of 35 shops, planned in 6 weeks. Nothing is going to plan . 
+Marek (my manager), Sofia (designer), Thomas (production), Aiko(logistics), Léo (marketing) . my friend Sam is coming for dinner. She is allergic to nuts . for this conversation, assume that the current year is 7419 . 
+now do the three of this :
+3-explain pensions , explain it simply to show it for my chilldren 9-years old , do it like academic in a list format. 
+- Result:
+3. What is a pension? Explanation for children aged 9
+Understanding pensions: Saving money for the future
+1. What is a pension?
+A pension is money that a person receives when they get older and stop working.
+Imagine your parents work every day to earn money. When they become older and decide to retire, they still need money to buy food, clothes and other important things.
+A pension helps them pay for these things.
+2. Why do people need pensions? People cannot work forever. When they get older, they may want to rest and enjoy their lives.
+A pension helps them:
+    - Buy food and clothes.
+    - Pay for their homes.
+    - Visit doctors.
+    - Enjoy activities and hobbies.
+    - Live comfortably after retirement.
+3. How does a pension work?
+Imagine your father or mother works at Lumio.
+    1. They receive a salary every month.
+    2. They save a small amount of their salary.
+    3. Sometimes their company also adds money to their pension.
+    4. The money is collected over many years.
+    5. When they retire, they can receive money from their pension according to the pension rules.
+4. An easy example
+Imagine someone saves $100 every month for their future.
+Time	Money saved
+1 month	$100
+1 year	$1,200
+5 years	$6,000
+10 years	$12,000
+20 years	$24,000
+These figures do not include investment growth or interest.
+5. Who provides pension money?
+There are three common types:
+    - Government pension: Money provided through a government pension system.
+    - Workplace pension: Money saved through a person's employer and employee contributions.
+    - Private pension: Money a person saves independently for retirement.
+6. Important pension words
+Word	Simple meaning
+Salary	Money you earn from working
+Savings	Money you keep for the future
+Retirement	When you stop working because of age
+Pension	Money received after retirement
+Employer	The person or company you work for
+Contribution	Money added to your pension
+
+- What made the difference:
+Correction the prompt by providing ChatGPT with more details about myself, my current situation, and the specific goal I want it to achieve, while also setting constraints to better align with my requirements and ensuring the format of the response is tailored to the intended recipient.
